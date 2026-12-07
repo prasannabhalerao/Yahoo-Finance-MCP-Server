@@ -1,0 +1,7 @@
+Ticker
+balanceSheet
+companyNameSymbol
+financials
+incomeStatement
+live
+main

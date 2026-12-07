@@ -1,0 +1,21 @@
+
+[project]
+name = "yahoo-finance-mcp"
+version = "0.1.0"
+description = "MCP server for Yahoo Finance"
+dependencies = [
+    "mcp[cli]>=1.9.3",
+    "pandas>=2.3.0",
+    "yfinance>=0.2.62",
+]
+
+[tool.setuptools]
+py-modules = [
+    "main",
+    "Ticker",
+    "financials",
+    "balanceSheet",
+    "incomeStatement",
+    "companyNameSymbol",
+    "live",
+]
