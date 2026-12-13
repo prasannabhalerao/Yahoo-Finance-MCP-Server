@@ -1,5 +1,7 @@
 # Yahoo Finance MCP Server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/prasannabhalerao-yahoo-finance-mcp-server-79hqnh?v=4bb681aa189537af8f1ad6feb8609cc0)](https://m8ven.ai/mcp/prasannabhalerao-yahoo-finance-mcp-server-79hqnh?s=readme)
+
 A Python-based **Model Context Protocol (MCP) Server** that provides stock market and financial information using Yahoo Finance data through the `yfinance` library.
 
 ## Overview
@@ -172,6 +174,11 @@ This project is intended for educational and informational purposes. Financial d
 
 ## Author
 
-**YOUR NAME**
+**Prasanna Bhalerao**
 
-GitHub: https://github.com/YOUR_USERNAME
+- GitHub: [@prasannabhalerao](https://github.com/prasannabhalerao)
+- LinkedIn: [Prasanna Bhalerao](https://www.linkedin.com/in/prasanna-bhalerao-72266a264/)
+
+---
+
+If you find this project useful, consider giving it a ⭐ on GitHub!
