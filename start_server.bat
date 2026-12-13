@@ -1,3 +1,9 @@
+
 @echo off
-call C:\Users\surya\anaconda3\Scripts\activate.bat finenv
+cd /d "%~dp0"
+
+call .venv\Scripts\activate.bat
+
 python main.py
+
+pause
